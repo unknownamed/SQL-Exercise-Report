@@ -1,8 +1,6 @@
 <a id="project-overview-added"></a>
 
-[프로젝트 안내](#project-overview-added) · [기존 README 전체 내용](#original-readme-preserved)
-
-# SQL Exercise Report
+# SQL 실습 보고서
 
 **창원대학교 데이터베이스 개론 수업에서 진행한 MariaDB SQL 실습 보고서입니다.**
 
