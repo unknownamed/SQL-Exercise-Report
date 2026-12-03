@@ -4,10 +4,6 @@
 
 학생·강사·과목·수강신청 테이블을 만들고, 데이터 삽입부터 조회·집계·수정·삭제까지 쿼리와 실행 결과를 기록했습니다.
 
-`MariaDB` · `SQL` · `HeidiSQL`
-
-[쿼리와 실행 결과 전체](LEARNING-NOTES.md) · [제출 보고서 PDF](docs/보고서.pdf)
-
 ## 실행 예시 · 세 명 이상 신청한 과목 찾기
 
 데이터베이스 과목에 3명, 운영체제 과목에 2명이 신청한 예시입니다. 보고서 5번의 쿼리는 과목별 인원을 세고, 기준을 만족한 과목만 강사와 연결합니다. 아래 명령은 Python 표준 라이브러리의 임시 SQLite DB에서 같은 SELECT를 실행합니다.
@@ -21,6 +17,10 @@ python docs/demo/run.py
 ```
 
 [실행할 SELECT](docs/demo/query.sql) · [합성 입력 데이터](docs/demo/sample.sql) · [MariaDB 원래 실행 결과](docs/sql-report.md)
+
+`MariaDB` · `SQL` · `HeidiSQL`
+
+[쿼리와 실행 결과 전체](LEARNING-NOTES.md) · [제출 보고서 PDF](docs/보고서.pdf)
 
 ## 데이터 구조
 
